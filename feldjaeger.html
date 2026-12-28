@@ -957,56 +957,12 @@ button.azp small{color:var(--sub);font-size:.8rem}
   });
 })();
 </script>
-<style id="fj">
-:root{--bg:#e7e8e0;--card:#fdfdfa;--ink:#1b2016;--sub:#566048;--line:#c6c9b8;--inb:#9aa085;--ac:#9a4d00;--gold:#9a4d00;--ac-ink:#fff;--ph:#2f3826;--brand:#4b5a34;--org:#f08a00;--r:2px;--sans:"BundesSans Office","BundesSans",Calibri,"Segoe UI",Arial,sans-serif;--cond:"BundesSans Condensed","Roboto Condensed","Arial Narrow",var(--sans);--mono:var(--sans);--fc:var(--sans)}
-:root[data-theme=dark]{--bg:#14170f;--card:#1f2418;--ink:#eceee4;--sub:#a9b097;--line:#3b432e;--inb:#56603f;--ac:#ff9a1f;--gold:#ff9a1f;--ac-ink:#1c1000;--ph:#0f120b}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#14170f;--card:#1f2418;--ink:#eceee4;--sub:#a9b097;--line:#3b432e;--inb:#56603f;--ac:#ff9a1f;--gold:#ff9a1f;--ac-ink:#1c1000;--ph:#0f120b}}
-body{background:var(--bg)}
-header{padding:10px 22px 10px 30px;background:var(--ph);border:0;margin-bottom:22px}
-header::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:linear-gradient(#000 33.3%,#d00 0 66.6%,#fc0 0)}
-header::after{bottom:-5px;height:5px;background:var(--org)}
-.htxt b,.fj-plate{display:inline-block;padding:3px 14px;color:#fff;background:#0b0c09;border-block:3px solid var(--org);font:700 1.45rem/1.2 var(--cond);letter-spacing:.14em}
-.htxt small{font:500 .8rem var(--sans);color:#c3c9b2;letter-spacing:0}
-.n144{background:#a80016}
-#clk{border-color:#56603f}#clk b{color:var(--org)}#clk small{color:#c3c9b2}
-header button.alt,#lay,#lay button+button{border-color:#66714d}
-#lay button.on,header button.alt:hover{background:var(--org);color:#1c1000}
-.card::after{display:none}
-.card>h2:first-child{border-left:6px solid var(--org);color:#fff;font:700 1.05rem var(--cond);letter-spacing:.03em}
-.card>h2:first-child::before{display:none}
-h2,h3,.tabs button{font-family:var(--cond)}
-h3{color:var(--sub);font-size:.95rem;text-transform:none;letter-spacing:0;border-bottom:2px solid var(--line)}
-.tabs{gap:3px;border-bottom:4px solid var(--brand)}
-.tabs button{font:700 1rem var(--cond);background:var(--card);border:0}
-.tabs button.on{color:#fff;background:var(--brand);box-shadow:inset 0 4px var(--org)}
-#login{display:grid;grid-template-columns:1fr 1fr;column-gap:28px;align-content:start;max-width:860px;padding:0 28px 24px 0}
-#login::before,#login>img.logo{display:none}
-#login>*{grid-column:2;min-width:0}
-#login>.fj-hero{grid-column:1;grid-row:1/span 8;padding:44px 28px;color:#eef0e6;background:#2f3826;border-right:6px solid var(--org)}
-.fj-hero img{width:104px}
-.fj-motto{font:italic 1.5rem Georgia,serif;color:#ffb052;margin:0}
-#login>.card>h2:first-child,#login>h2{margin:36px 0 6px;padding:0;background:none;border:0;color:var(--ink);font-size:1.7rem}
-#login>h2::before{display:none}
-@media(max-width:700px){#login{display:block;padding:0 18px 18px}#login>.fj-hero{margin:0 -18px;padding:24px 18px;border:0;border-bottom:6px solid var(--org)}}
-.rbody{border:2px solid #69744e;border-radius:6px 6px 22px 22px;background:linear-gradient(#4a5536,#232a19)}
-#rbar{background:#2f3826;border-color:#69744e;color:#fff;font-weight:700}
-.brand{color:#e4e8d6;font:700 .95rem var(--cond)}
-#radio select,.soft button,.pad button{background:#14170f;border-color:#000;color:#eef0e6}
-.pad small{color:#b9c0a5;font-size:.6rem}
-.pad button.on{background:var(--org);color:#1c1000}.pad button.on small{color:#1c1000}
-.knob i{background:var(--org);box-shadow:none}
-#ptt{color:#1c1000;background:linear-gradient(#ffa126,#d97400);border-color:#5c3200}
-#radio.tx #ptt{color:#fff}
-#hbo{background:#2f3826;color:#fff;border-left:5px solid var(--org)}
-#hb{padding:18px;border-top:8px solid var(--org)}
-#hb summary{font:700 1.1rem var(--cond)}
-</style>
 </head>
 <body>
-<header><img class="logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZmlsbD0iIzM0NDAyYSIgc3Ryb2tlPSIjZjA4YTAwIiBzdHJva2Utd2lkdGg9IjQiIGQ9Ik02IDZoNTJ2MzBRNTIgNTQgMzIgNjFRMTIgNTQgNiAzNloiLz48dGV4dCB4PSIzMiIgeT0iMzgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZKZzwvdGV4dD48L3N2Zz4=" alt="Feldjäger der Bundeswehr"><div class="htxt"><b>FELDJÄGER</b><small>Einsatzführung der Bundeswehr</small></div><div class="hband"></div><div class="n144" title="Notruf">Notruf <b>110</b></div><div id="clk"><b></b><small></small></div><span id="who"></span><button class="alt" id="theme" type="button"></button><div id="lay" role="group" aria-label="Layout"><button type="button" data-l="laptop" title="Laptop-Layout" aria-pressed="false"><i>💻</i><span>Laptop</span></button><button type="button" data-l="tablet" title="Tablet-Layout" aria-pressed="false"><i>▭</i><span>Tablet</span></button><button type="button" data-l="handy" title="Handy-Layout" aria-pressed="false"><i>📱</i><span>Handy</span></button></div><button class="alt" id="adm" type="button" title="Administration: Zugänge und Fahrzeugstamm"><i>🔑</i> Admin</button></header>
+<header><img class="logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZmlsbD0iIzM0NDAyYSIgc3Ryb2tlPSIjZjA4YTAwIiBzdHJva2Utd2lkdGg9IjQiIGQ9Ik02IDZoNTJ2MzBRNTIgNTQgMzIgNjFRMTIgNTQgNiAzNloiLz48dGV4dCB4PSIzMiIgeT0iMzgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZKZzwvdGV4dD48L3N2Zz4=" alt="Feldjäger der Bundeswehr"><div class="htxt"><b>Feldjäger der Bundeswehr</b><small>EINSATZFÜHRUNG &middot; DEUTSCHLAND</small></div><div class="hband"></div><div class="n144" title="Notruf">Notruf <b>110</b></div><div id="clk"><b></b><small></small></div><span id="who"></span><button class="alt" id="theme" type="button"></button><div id="lay" role="group" aria-label="Layout"><button type="button" data-l="laptop" title="Laptop-Layout" aria-pressed="false"><i>💻</i><span>Laptop</span></button><button type="button" data-l="tablet" title="Tablet-Layout" aria-pressed="false"><i>▭</i><span>Tablet</span></button><button type="button" data-l="handy" title="Handy-Layout" aria-pressed="false"><i>📱</i><span>Handy</span></button></div><button class="alt" id="adm" type="button" title="Administration: Zugänge und Fahrzeugstamm"><i>🔑</i> Admin</button></header>
 <div id="banner" hidden></div>
 <main>
-<section id="login" class="card"><aside class="fj-hero"><img data-logo alt=""><p class="fj-plate">FELDJÄGER</p><p class="fj-motto" lang="la">Suum cuique</p><p>Jedem das Seine. Einsatzführung, Funk und Vorschriften für Streife, Verkehrsdienst und Ermittlung.</p></aside>
+<section id="login" class="card">
   <img class="logo" data-logo alt="Feldjäger der Bundeswehr">
   <h2>Anmelden</h2><p class="hint">Melde dich mit deinem Zugang an. Zugänge und Fahrzeuge legt die Administration an.</p>
   <div id="l-s1"><label for="l-user">Zugangsname</label><input id="l-user" autocomplete="username" autocapitalize="none" spellcheck="false"><label for="l-pw">Passwort</label><input id="l-pw" type="password" autocomplete="current-password"><div class="row"><button id="l-go" type="button">Anmelden</button></div></div>
